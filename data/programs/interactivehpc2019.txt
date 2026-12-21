@@ -1,0 +1,7 @@
+# Interactive HPC 2019 (2nd Interactive HPC), held with ISC 2019
+# source: dblp (conf/supercomputer) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-04, read 2026-12-20.
+# GAP: no sessions or session chairs yet.
+Open OnDemand: HPC for Everyone | Robert E. Settlage {Robert E. Settlage Dblpbdcxdedi}; Alan Chalker {Alan Chalker Dblpbegxibhc}; Eric Franz {Eric Franz Dblpbcjxccje}; Douglas Johnson {Douglas Johnson Dblpbcxdhje}; Steven M. Gallo {Steven M. Gallo Dblpecxcdad}; Edgar Moore {Edgar Moore Dblpcfexhgii}; David E. Hudak {David E. Hudak Dblpibxdecd}
+Highly Interactive, Steered Scientific Workflows on HPC Systems: Optimizing Design Solutions | John R. Ossyra {John R. Ossyra Dblpcfexhhbj}; Ada Sedova {Ada Sedova Dblpcdexccfi}; Matthew B. Baker {Matthew B. Baker Dblpbhaxcjci}; Jeremy C. Smith {Jeremy C. Smith Dblpiexfbbb}
+The Role of Interactive Super-Computing in Using HPC for Urgent Decision Making | Nick Brown {Nick Brown Dblpbcdxgbbhyc}; Rupert Nash {Rupert Nash Dblpbbjxfacf}; Gordon Gibb {Gordon Gibb Dblpcdexjgbd}; Bianca Prodan {Bianca Prodan Dblpcfexhicd}; Max Kontak {Max Kontak Dblpcfbxdbij}; Vyacheslav Olshevsky {Vyacheslav Olshevsky Dblpbjbxbgdf}; Wei Der Chien {Wei Der Chien Dblpcbhxbhja}

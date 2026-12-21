@@ -1,0 +1,25 @@
+# All Interactive HPC workshops. Each was held together with a bigger conference (host): sc = SC (International Conference for High Performance Computing, Networking, Storage and Analysis), isc = ISC (ISC High Performance, the International Supercomputing Conference).
+# In the joint atlas of all conferences the galaxy of this workshop lies partly inside each host galaxy,
+# as much as its share of the editions held there.
+#
+# n        entry number here (1, 2, 3...); the workshop's own number is in the comment
+# year     year it took place
+# dates    dates of the workshop
+# place    city and country: the place of the host conference that year
+# web      the record of the proceedings (dblp page or DOI) or the programme page
+# program  the file in data/programs/ with its papers ("" = not found yet)
+# checked  true when the dates were read and the papers are in
+# host     the conference it was held together with that year (none = held on its own)
+# Made by tools/import_items.py from data/sources/editions.tsv.
+
+- {n: 1, year: 2018, dates: "June 28, 2018", place: "Frankfurt, Germany", web: "https://doi.org/10.1007/978-3-030-02465-9", program: "interactivehpc2018.txt", checked: true, host: isc}   # 1st Interactive HPC
+- {n: 2, year: 2019, dates: "June 20, 2019", place: "Frankfurt, Germany", web: "https://doi.org/10.1007/978-3-030-34356-9", program: "interactivehpc2019.txt", checked: true, host: isc}   # 2nd Interactive HPC
+- {n: 3, year: 2019, dates: "November 18, 2019", place: "Denver, Colorado, USA", web: "", program: "", checked: false, host: sc}   # 3rd Interactive HPC
+- {n: 4, year: 2020, dates: "November 2020", place: "online (SC20, Atlanta, Georgia, USA)", web: "", program: "", checked: false, host: sc}   # 4th Interactive HPC
+- {n: 5, year: 2022, dates: "May 2022", place: "Hamburg, Germany", web: "https://doi.org/10.1007/978-3-031-23220-6", program: "interactivehpc2022.txt", checked: true, host: isc}   # 5th Interactive HPC
+- {n: 6, year: 2022, dates: "November 2022", place: "Dallas, Texas, USA", web: "https://sc22.supercomputing.org/proceedings/workshops/workshop_sessions.html", program: "interactivehpc2022b.txt", checked: true, host: sc}   # 1st Interactive HPC
+- {n: 7, year: 2023, dates: "May 2023", place: "Hamburg, Germany", web: "https://doi.org/10.1007/978-3-031-40843-4", program: "interactivehpc2023.txt", checked: true, host: isc}   # 2nd Interactive HPC
+- {n: 8, year: 2024, dates: "May 2024", place: "Hamburg, Germany", web: "https://doi.org/10.1007/978-3-031-73716-9", program: "interactivehpc2024.txt", checked: true, host: isc}   # 3rd Interactive HPC
+- {n: 9, year: 2024, dates: "November 2024", place: "Atlanta, Georgia, USA", web: "https://dblp.org/db/conf/sc/index.html", program: "interactivehpc2024b.txt", checked: true, host: sc}   # 4th Interactive HPC
+- {n: 10, year: 2025, dates: "June 2025", place: "Hamburg, Germany", web: "https://doi.org/10.1007/978-3-032-07612-0", program: "interactivehpc2025.txt", checked: true, host: isc}   # 5th Interactive HPC
+- {n: 11, year: 2025, dates: "November 2025", place: "St. Louis, Missouri, USA", web: "https://dblp.org/db/conf/sc/index.html", program: "interactivehpc2025b.txt", checked: true, host: sc}   # 6th Interactive HPC

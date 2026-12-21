@@ -1,0 +1,13 @@
+# One row per edition of Interactive HPC. Read by tools/import_items.py. host: the conference it met with (empty = on its own).
+n	year	own_number	host	dates	place	web
+1	2018	1	isc	June 28, 2018	Frankfurt, Germany	https://doi.org/10.1007/978-3-030-02465-9
+2	2019	2	isc	June 20, 2019	Frankfurt, Germany	https://doi.org/10.1007/978-3-030-34356-9
+3	2019	3	sc	November 18, 2019	Denver, Colorado, USA	
+4	2020	4	sc	November 2020	online (SC20, Atlanta, Georgia, USA)	
+5	2022	5	isc	May 2022	Hamburg, Germany	https://doi.org/10.1007/978-3-031-23220-6
+6	2022	1	sc	November 2022	Dallas, Texas, USA	https://sc22.supercomputing.org/proceedings/workshops/workshop_sessions.html
+7	2023	2	isc	May 2023	Hamburg, Germany	https://doi.org/10.1007/978-3-031-40843-4
+8	2024	3	isc	May 2024	Hamburg, Germany	https://doi.org/10.1007/978-3-031-73716-9
+9	2024	4	sc	November 2024	Atlanta, Georgia, USA	https://dblp.org/db/conf/sc/index.html
+10	2025	5	isc	June 2025	Hamburg, Germany	https://doi.org/10.1007/978-3-032-07612-0
+11	2025	6	sc	November 2025	St. Louis, Missouri, USA	https://dblp.org/db/conf/sc/index.html

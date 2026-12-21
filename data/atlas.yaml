@@ -1,0 +1,21 @@
+# Settings of the Interactive HPC atlas. Read by tools/build_atlas.py.
+id: interactivehpc
+short: "Interactive HPC (Interactive and Urgent HPC)"
+name: "Workshop on Interactive High-Performance Computing (from 2022: Combined Workshop on Interactive and Urgent HPC)"
+edition_word: workshop
+repo: https://github.com/ZeboZebo702/InteractiveHPC_atlas
+site: https://zebozebo702.github.io/InteractiveHPC_atlas/
+intro: >-
+  Every circle is a person who gave a paper or a talk at Interactive HPC, the Workshop on Interactive High-Performance Computing (from 2022: Combined Workshop on Interactive and Urgent HPC):
+  a workshop on working with supercomputers interactively (notebooks, live steering) and on using them when decisions are urgent. It began in 2018 with ISC in Frankfurt and met with ISC and SC. In 2022 it joined with the Workshop on HPC for Urgent Decision Making (UrgentHPC, at SC 2019-2021) as the Combined Workshop on Interactive and Urgent HPC, which counts its editions anew from 1.
+  It met with bigger conferences, but it has its own organizers and programme committee.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The papers and their authors come from dblp, which gives every author an id of their own.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the talks of SC 2019 and SC 2020 (the programme pages name no speakers), ISC 2026, and the session chairs.
+talks_note: >-
+  Keynotes, invited talks and panels are shown with a label and counted apart from the papers; turn them off
+  with the box “talks, panels and session chairs”.

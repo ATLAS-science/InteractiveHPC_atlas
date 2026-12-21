@@ -1,0 +1,9 @@
+# Interactive HPC 2025 (6th Interactive HPC), held with SC 2025
+# source: https://sc25.supercomputing.org (programme pages); dblp (conf/sc) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-04, read 2026-12-20.
+# GAP: no sessions or session chairs yet.
+@talk Open OnDemand: Connecting Computing Power with Powerful Minds | Alan Chalker {Alan Chalker Dblpbegxibhc}
+Modeling and Optimizing Real-Time Telescope Interaction for Multi-wavelength Observation of Gamma-ray Bursts | Ye Htet {Ye Htet Dblpcgexgbcc}; Marion Sudvarg {Marion Sudvarg Dblpdaaxjbeb}; Honghao Yang {Honghao Yang Dblpibxcjig}; Jeremy Buhler {Jeremy Buhler Dblpbxjeremybuhler}; Roger D. Chamberlain {Roger D. Chamberlain Dblpbcxcgjg}; James H. Buckley {James H. Buckley Dblpdixbee}
+Evaluating HPC Scheduling Strategies for Urgent Workloads | Ketan Maheshwari {Ketan Maheshwari Dblpjfxhffb}; Anderson Borch {Anderson Borch Dblpecbxcfgc}; Jordan Webb {Jordan Webb Dblpdgaxdbee}; Brian Etz {Brian Etz Dblpdjbxefhh}; Ross Miller {Ross Miller Dblpchxibec}; Frédéric Suter {Frédéric Suter Dblpggxddeb}; Sarp Oral {Sarp Oral Dblpgbxfbhi}; Rafael Ferreira da Silva {Rafael Ferreira da Silva Dblpaixbaaea}
+Implementing support for Interactive and AI workloads in a traditional HPC environment | Jay McGlothlin {Jay McGlothlin Dblpecbxciab}; Christopher D. Carothers {Christopher D. Carothers Dblpgaxfhhb}
+Physical System Study on Balancing Interactive and Batch Job Performance through Oversubscribing Scheduling | Shohei Minami {Shohei Minami Dblpcidxdaci}; Toshio Endo {Toshio Endo Dblpfgxbbca}; Akihiro Nomura {Akihiro Nomura Dblphexecgayc}; Hiroki Ohtsuji {Hiroki Ohtsuji Dblpbfexiaif}; Jun Kato {Jun Kato Dblpdejxjcja}; Masahiro Miwa {Masahiro Miwa Dblpjhxfbif}; Eiji Yoshida {Eiji Yoshida Dblpdaxeahf}

@@ -1,0 +1,6 @@
+# Interactive HPC 2022 (5th Interactive HPC), held with ISC 2022
+# source: dblp (conf/supercomputer) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-04, read 2026-12-20.
+# GAP: no sessions or session chairs yet.
+Interactive, Cloud-Native Workflows on HPC Using KNoC | Evangelos Maliaroudakis {Evangelos Maliaroudakis Dblpcjexaieb}; Antony Chazapis {Antony Chazapis Dblpdaxdggh}; Alexandros Kanterakis {Alexandros Kanterakis Dblpghxfaai}; Manolis Marazakis {Manolis Marazakis Dblpjaxdhae}; Angelos Bilas {Angelos Bilas Dblpjgxefhi}
+Workflows to Driving High-Performance Interactive Supercomputing for Urgent Decision Making | Nick Brown {Nick Brown Dblpbcdxgbbhyc}; Rupert Nash {Rupert Nash Dblpbbjxfacf}; Gordon Gibb {Gordon Gibb Dblpcdexjgbd}; Evgenij Belikov {Evgenij Belikov Dblpiaxhcaj}; Artur Podobas {Artur Podobas Dblpbcfxigih}; Wei Der Chien {Wei Der Chien Dblpcbhxbhja}; Stefano Markidis {Stefano Markidis Dblpcfxcaga}; Markus Flatken {Markus Flatken Dblpbcaxidhf}; Andreas Gerndt {Andreas Gerndt Dblpdhxegha}

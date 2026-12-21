@@ -1,0 +1,6 @@
+# Interactive HPC 2023 (2nd Interactive HPC), held with ISC 2023
+# source: dblp (conf/supercomputer) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-04, read 2026-12-20.
+# GAP: no sessions or session chairs yet.
+From Desktop to Supercomputer: Computational Fluid Dynamics Augmented by Molecular Dynamics Using MaMiCo and preCICE | Louis Viot {Louis Viot Dblpcbhxcehd}; Yannick Piel {Yannick Piel Dblpdffxchga}; Philipp Neumann {Philipp Neumann Dblpeixjgdg}
+Open OnDemand Connector for Amazon Elastic Kubernetes Service (EKS) | Faras Sadek {Faras Sadek Dblpdffxdceb}; Milson Munakami {Milson Munakami Dblpbhcxcbfj}; Arthur Barrett {Arthur Barrett Dblpdffxcded}; Vesna Tan {Vesna Tan Dblpdffxdacf}; Jeremy Guillette {Jeremy Guillette Dblpccexgccb}; Robert M. Freeman Jr. {Robert M. Freeman Jr. Dblpacxbcba}; Raminder Singh {Raminder Singh Dblpbhxhffe}
