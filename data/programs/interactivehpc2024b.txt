@@ -1,0 +1,12 @@
+# Interactive HPC 2024 (4th Interactive HPC), held with SC 2024
+# source: https://sc24.supercomputing.org (programme pages); dblp (conf/sc) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-04, read 2026-12-20.
+# GAP: no sessions or session chairs yet.
+@keynote Interactive and Urgent High-Performance Computing in the Era of AI | Sadaf R. Alam {Sadaf R. Alam Dblpgcxdhhd}
+@talk Design Decisions in Jetstream 2 for Improved ROI | John Michael Lowe {John Michael Lowe Dblpbifxbcac}
+@talk Optimising Science Workflows with On-Demand Machine Learning Inference on Perlmutter Supercomputer | Andrew Naylor {Andrew Naylor Dblpbghxjaag}
+@talk ExpressHPC: Towards "Connected Supercomputing" Enabling On-Demand Job Execution for Disaster Resilience | Hiroyuki Takizawa {Hiroyuki Takizawa Dblpiaxfeee}
+@talk Leveraging DOE infrastructure for Large-Scale Data Analysis in Collaborative Science | Daniela Cassol {Daniela Cassol Dblpdgaxcgde}
+Interactive HPC and the LUNARC Desktop Environment | Jonas Lindemann {Jonas Lindemann Dblpcgxcc}; Anders Follin {Anders Follin Dblpdhexifba}
+Enabling Scientific Collaboration with JupyterHub | Min Ragan-Kelley {Min Ragan-Kelley Dblpccxfgih}; Matthew L. Henderson {Matthew L. Henderson Dblpcgbxgace}; Fernando Pérez {Fernando Pérez Dblpicxbgcgyc}; Rollin C. Thomas {Rollin C. Thomas Dblpffxgdhd}; Shreyas Cholia {Shreyas Cholia Dblpjexejdf}; Lavanya Ramakrishnan {Lavanya Ramakrishnan Dblpiaxbgja}
+JUmPER: Performance Data Monitoring, Instrumentation and Visualization for Jupyter Notebooks | Elias Werner {Elias Werner Dblpcabxfbij}; Anton Rygin {Anton Rygin Dblpdjfxbhej}; Andreas Gocht-Zech {Andreas Gocht-Zech Dblpbjjxighe}; Sebastian Döbel {Sebastian Döbel Dblpcahxhcbe}; Matthias Lieber {Matthias Lieber Dblpejxcbcd}

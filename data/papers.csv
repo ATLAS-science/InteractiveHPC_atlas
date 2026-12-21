@@ -1,0 +1,41 @@
+edition,year,kind,title,people,session,programme
+1,2018,paper,"Lessons Learned from a Decade of Providing Interactive, On-Demand High Performance Computing to Scientists and Engineers",Julia S. Mullen; Albert Reuther; William Arcand; Bill Bergeron; David Bestor; Chansup Byun; Vijay Gadepally; Michael Houle; Matthew Hubbell; Michael Jones; Anna Klein; Peter Michaleas; Lauren Milechin; Andrew Prout; Antonio Rosa; Siddharth Samsi; Charles Yee; Jeremy Kepner,,interactivehpc2018.txt
+1,2018,paper,Enabling Interactive Supercomputing at JSC Lessons Learned,Jens Henrik Göbbert; Tim Kreuzer; Alice Grosch; Andreas Lintermann; Morris Riedel,,interactivehpc2018.txt
+1,2018,paper,Interactive Distributed Deep Learning with Jupyter Notebooks,Steven Andrew Farrell; Aaron Vose; Oliver Evans; Matthew L. Henderson; Shreyas Cholia; Fernando Pérez; Wahid Bhimji; Shane Canon; Rollin C. Thomas; Prabhat,,interactivehpc2018.txt
+2,2019,paper,Open OnDemand: HPC for Everyone,Robert E. Settlage; Alan Chalker; Eric Franz; Douglas Johnson; Steven M. Gallo; Edgar Moore; David E. Hudak,,interactivehpc2019.txt
+2,2019,paper,"Highly Interactive, Steered Scientific Workflows on HPC Systems: Optimizing Design Solutions",John R. Ossyra; Ada Sedova; Matthew B. Baker; Jeremy C. Smith,,interactivehpc2019.txt
+2,2019,paper,The Role of Interactive Super-Computing in Using HPC for Urgent Decision Making,Nick Brown; Rupert Nash; Gordon Gibb; Bianca Prodan; Max Kontak; Vyacheslav Olshevsky; Wei Der Chien,,interactivehpc2019.txt
+5,2022,paper,"Interactive, Cloud-Native Workflows on HPC Using KNoC",Evangelos Maliaroudakis; Antony Chazapis; Alexandros Kanterakis; Manolis Marazakis; Angelos Bilas,,interactivehpc2022.txt
+5,2022,paper,Workflows to Driving High-Performance Interactive Supercomputing for Urgent Decision Making,Nick Brown; Rupert Nash; Gordon Gibb; Evgenij Belikov; Artur Podobas; Wei Der Chien; Stefano Markidis; Markus Flatken; Andreas Gerndt,,interactivehpc2022.txt
+6,2022,invited,Emergency Forecasting of Volcanic Gas Dispersion,Ralph Burton; Stephen Mobbs; Mark Woodhouse; Alan Gadian,,interactivehpc2022b.txt
+6,2022,talk,Interactive Computing with Serverless Functions in rFaaS,Marcin Copik,,interactivehpc2022b.txt
+6,2022,talk,Image-Guided Adaptive Radiation Therapy (IGART) Based on Massive Parallelism and Real-Time Scheduling,Vahdaneh Kiani,,interactivehpc2022b.txt
+6,2022,talk,Tackling COVID-19 at the Regional HPC Center ROMEO,Arnaud Renard,,interactivehpc2022b.txt
+6,2022,talk,Interactive HPC Using Jupyter,Matthew Henderson,,interactivehpc2022b.txt
+6,2022,talk,Enabling High Performance Remote Research Desktops with ThinLinc,Robert Henschel,,interactivehpc2022b.txt
+6,2022,talk,"Can Serverless Computing Enable ""Quick"" Supercomputing?",Rohan Basu Roy; Devesh Tiwari,,interactivehpc2022b.txt
+6,2022,paper,"The Design and Utilization of PanSim, a Portable Pandemic Simulator",Istvan Z. Reguly; Bence Keömley-Horváth; Gergely Horvath; Bálint Siklósi; Kálmán Tornai; János Juhasz; Gábor Szederkényi; György Cserey; Attila Csikász-Nagy,,interactivehpc2022b.txt
+6,2022,paper,Web-Based Volunteer Distributed Computing for Handling Time-Critical Urgent Workloads,Nick Brown,,interactivehpc2022b.txt
+6,2022,paper,Toward a Methodology for Building Dynamic Urgent Applications on Continuum Computing Platforms,Daniel Balouek-Thomert; Eddy Caron; Laurent Lefevre; Manish Parashar,,interactivehpc2022b.txt
+6,2022,paper,Accelerated Workflow for Advanced Kinetic Equilibria,Torrin Bechtel,,interactivehpc2022b.txt
+7,2023,paper,From Desktop to Supercomputer: Computational Fluid Dynamics Augmented by Molecular Dynamics Using MaMiCo and preCICE,Louis Viot; Yannick Piel; Philipp Neumann,,interactivehpc2023.txt
+7,2023,paper,Open OnDemand Connector for Amazon Elastic Kubernetes Service (EKS),Faras Sadek; Milson Munakami; Arthur Barrett; Vesna Tan; Jeremy Guillette; Robert M. Freeman Jr.; Raminder Singh,,interactivehpc2023.txt
+8,2024,paper,Challenges in Computing Resource Sharing Towards Next-Gen Interactive Accelerated HPC,Toshio Endo; Shohei Minami; Akihiro Nomura; Hiroki Ohtsuji; Jun Kato; Masahiro Miwa; Eiji Yoshida; Tomoya Yuki; Ryuichi Sakamoto,,interactivehpc2024.txt
+8,2024,paper,Accelerating Time-to-Science by Streaming Detector Data Directly into Perlmutter Compute Nodes,Samuel S. Welborn; Christopher J. Harris; Peter Ercius; Deborah Bard; Bjoern Enders,,interactivehpc2024.txt
+8,2024,paper,Use Cases for High Performance Research Desktops,Robert Henschel; Jonas Lindemann; Anders Follin; Bernd Dammann; H. E. Cicada Brokaw Dennis; Abhinav Thota,,interactivehpc2024.txt
+9,2024,keynote,Interactive and Urgent High-Performance Computing in the Era of AI,Sadaf R. Alam,,interactivehpc2024b.txt
+9,2024,talk,Design Decisions in Jetstream 2 for Improved ROI,John Michael Lowe,,interactivehpc2024b.txt
+9,2024,talk,Optimising Science Workflows with On-Demand Machine Learning Inference on Perlmutter Supercomputer,Andrew Naylor,,interactivehpc2024b.txt
+9,2024,talk,"ExpressHPC: Towards ""Connected Supercomputing"" Enabling On-Demand Job Execution for Disaster Resilience",Hiroyuki Takizawa,,interactivehpc2024b.txt
+9,2024,talk,Leveraging DOE infrastructure for Large-Scale Data Analysis in Collaborative Science,Daniela Cassol,,interactivehpc2024b.txt
+9,2024,paper,Interactive HPC and the LUNARC Desktop Environment,Jonas Lindemann; Anders Follin,,interactivehpc2024b.txt
+9,2024,paper,Enabling Scientific Collaboration with JupyterHub,Min Ragan-Kelley; Matthew L. Henderson; Fernando Pérez; Rollin C. Thomas; Shreyas Cholia; Lavanya Ramakrishnan,,interactivehpc2024b.txt
+9,2024,paper,"JUmPER: Performance Data Monitoring, Instrumentation and Visualization for Jupyter Notebooks",Elias Werner; Anton Rygin; Andreas Gocht-Zech; Sebastian Döbel; Matthias Lieber,,interactivehpc2024b.txt
+10,2025,paper,Dynamic Resource Management Framework for Elastic Computing,Arjun Parab; Amir Raoofy; Josef Weidendorfer,,interactivehpc2025.txt
+10,2025,paper,Enabling Seamless Transitions from Experimental to Production HPC for Interactive Workflows,Brian Etz; David M. Rogers; Michael J. Brim; Ketan Maheshwari; Kellen Leland; Tyler J. Skluzacek; Jack Lange; Daniel Pelfrey; Jordan Webb; Patrick M. Widener; Ryan Adamson; Christopher Zimmer; Verónica G. Melesse Vergara; Mallikarjun Shankar; Sarp Oral; Rafael Ferreira da Silva,,interactivehpc2025.txt
+10,2025,paper,A Novel Approach to Dynamic Computing Using Slurm,Leonardo Sala; Ivano Talamo; Borys Sharapov; Greta Assmann; Alvise Dorigo,,interactivehpc2025.txt
+11,2025,talk,Open OnDemand: Connecting Computing Power with Powerful Minds,Alan Chalker,,interactivehpc2025b.txt
+11,2025,paper,Modeling and Optimizing Real-Time Telescope Interaction for Multi-wavelength Observation of Gamma-ray Bursts,Ye Htet; Marion Sudvarg; Honghao Yang; Jeremy Buhler; Roger D. Chamberlain; James H. Buckley,,interactivehpc2025b.txt
+11,2025,paper,Evaluating HPC Scheduling Strategies for Urgent Workloads,Ketan Maheshwari; Anderson Borch; Jordan Webb; Brian Etz; Ross Miller; Frédéric Suter; Sarp Oral; Rafael Ferreira da Silva,,interactivehpc2025b.txt
+11,2025,paper,Implementing support for Interactive and AI workloads in a traditional HPC environment,Jay McGlothlin; Christopher D. Carothers,,interactivehpc2025b.txt
+11,2025,paper,Physical System Study on Balancing Interactive and Batch Job Performance through Oversubscribing Scheduling,Shohei Minami; Toshio Endo; Akihiro Nomura; Hiroki Ohtsuji; Jun Kato; Masahiro Miwa; Eiji Yoshida,,interactivehpc2025b.txt

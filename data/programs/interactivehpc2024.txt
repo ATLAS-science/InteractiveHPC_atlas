@@ -1,0 +1,7 @@
+# Interactive HPC 2024 (3rd Interactive HPC), held with ISC 2024
+# source: dblp (conf/supercomputer) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-04, read 2026-12-20.
+# GAP: no sessions or session chairs yet.
+Challenges in Computing Resource Sharing Towards Next-Gen Interactive Accelerated HPC | Toshio Endo {Toshio Endo Dblpfgxbbca}; Shohei Minami {Shohei Minami Dblpcidxdaci}; Akihiro Nomura {Akihiro Nomura Dblphexecgayc}; Hiroki Ohtsuji {Hiroki Ohtsuji Dblpbfexiaif}; Jun Kato {Jun Kato Dblpdejxjcja}; Masahiro Miwa {Masahiro Miwa Dblpjhxfbif}; Eiji Yoshida {Eiji Yoshida Dblpdaxeahf}; Tomoya Yuki {Tomoya Yuki Dblpcabxbdic}; Ryuichi Sakamoto {Ryuichi Sakamoto Dblpbbjxbghb}
+Accelerating Time-to-Science by Streaming Detector Data Directly into Perlmutter Compute Nodes | Samuel S. Welborn {Samuel S. Welborn Dblpdhcxfghf}; Christopher J. Harris {Christopher J. Harris Dblpcadxiefa}; Peter Ercius {Peter Ercius Dblpdbaxbahd}; Deborah Bard {Deborah Bard Dblpcacxbihh}; Bjoern Enders {Bjoern Enders Dblpcecxfahf}
+Use Cases for High Performance Research Desktops | Robert Henschel {Robert Henschel Dblpefxfcef}; Jonas Lindemann {Jonas Lindemann Dblpcgxcc}; Anders Follin {Anders Follin Dblpdhexifba}; Bernd Dammann {Bernd Dammann Dblpbejxidii}; H. E. Cicada Brokaw Dennis {H. E. Cicada Brokaw Dennis Dblpcegxabci}; Abhinav Thota {Abhinav Thota Dblpibxidfh}

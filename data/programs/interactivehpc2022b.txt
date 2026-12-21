@@ -1,0 +1,15 @@
+# Interactive HPC 2022 (1st Interactive HPC), held with SC 2022
+# source: https://sc22.supercomputing.org (programme pages) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-04, read 2026-12-20.
+# GAP: no sessions or session chairs yet.
+@invited Emergency Forecasting of Volcanic Gas Dispersion | Ralph Burton; Stephen Mobbs; Mark Woodhouse; Alan Gadian
+@talk Interactive Computing with Serverless Functions in rFaaS | Marcin Copik {Marcin Copik Dblpbihxchai}
+@talk Image-Guided Adaptive Radiation Therapy (IGART) Based on Massive Parallelism and Real-Time Scheduling | Vahdaneh Kiani {Vahdaneh Kiani Dblpbjjxfcia}
+@talk Tackling COVID-19 at the Regional HPC Center ROMEO | Arnaud Renard {Arnaud Renard Dblpcfxgedb}
+@talk Interactive HPC Using Jupyter | Matthew Henderson {Matthew Henderson Dblpgfxecij}
+@talk Enabling High Performance Remote Research Desktops with ThinLinc | Robert Henschel {Robert Henschel Dblpefxfcef}
+@talk Can Serverless Computing Enable "Quick" Supercomputing? | Rohan Basu Roy {Rohan Basu Roy Dblpcegxgifd}; Devesh Tiwari {Devesh Tiwari Dblphgxjaid}
+The Design and Utilization of PanSim, a Portable Pandemic Simulator | Istvan Z. Reguly {Istvan Z. Reguly Dblpbcjxffcd}; Bence Keömley-Horváth {Bence Keömley-Horváth Dblpdcgxjfge}; Gergely Horvath {Gergely Horvath Dblpjfxbjbh}; Bálint Siklósi {Bálint Siklósi Dblpchaxdjjg}; Kálmán Tornai {Kálmán Tornai Dblphjxbaajg}; János Juhasz {János Juhasz Dblpbghxdjdi}; Gábor Szederkényi {Gábor Szederkényi Dblpaexdeic}; György Cserey {György Cserey Dblpjbxfiif}; Attila Csikász-Nagy {Attila Csikász-Nagy Dblpgcxbifa}
+Web-Based Volunteer Distributed Computing for Handling Time-Critical Urgent Workloads | Nick Brown {Nick Brown Dblpbcdxgbbhyc}
+Toward a Methodology for Building Dynamic Urgent Applications on Continuum Computing Platforms | Daniel Balouek-Thomert {Daniel Balouek-Thomert Dblpbgjxajjh}; Eddy Caron {Eddy Caron Dblpcxeddycaron}; Laurent Lefevre {Laurent Lefevre Dblpadxebga}; Manish Parashar {Manish Parashar Dblppxmanishparashar}
+Accelerated Workflow for Advanced Kinetic Equilibria | Torrin Bechtel {Torrin Bechtel Dblpdgaxchcg}
