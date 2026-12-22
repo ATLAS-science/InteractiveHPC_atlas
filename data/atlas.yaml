@@ -3,8 +3,8 @@ id: interactivehpc
 short: "Interactive HPC (Interactive and Urgent HPC)"
 name: "Workshop on Interactive High-Performance Computing (from 2022: Combined Workshop on Interactive and Urgent HPC)"
 edition_word: workshop
-repo: https://github.com/ZeboZebo702/InteractiveHPC_atlas
-site: https://zebozebo702.github.io/InteractiveHPC_atlas/
+repo: https://github.com/ATLAS-science/InteractiveHPC_atlas
+site: https://atlas-science.github.io/InteractiveHPC_atlas/
 intro: >-
   Every circle is a person who gave a paper or a talk at Interactive HPC, the Workshop on Interactive High-Performance Computing (from 2022: Combined Workshop on Interactive and Urgent HPC):
   a workshop on working with supercomputers interactively (notebooks, live steering) and on using them when decisions are urgent. It began in 2018 with ISC in Frankfurt and met with ISC and SC. In 2022 it joined with the Workshop on HPC for Urgent Decision Making (UrgentHPC, at SC 2019-2021) as the Combined Workshop on Interactive and Urgent HPC, which counts its editions anew from 1.

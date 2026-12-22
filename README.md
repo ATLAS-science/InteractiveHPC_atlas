@@ -1,6 +1,6 @@
 # Interactive HPC Authors Atlas
 
-**Open the atlas: https://zebozebo702.github.io/InteractiveHPC_atlas/**
+**Open the atlas: https://atlas-science.github.io/InteractiveHPC_atlas/**
 
 A map of the people of **Interactive HPC, the Workshop on Interactive High-Performance Computing (from 2022: Combined Workshop on Interactive and Urgent HPC)**: a workshop on working with supercomputers interactively (notebooks, live steering) and on using them when decisions are urgent.
 
